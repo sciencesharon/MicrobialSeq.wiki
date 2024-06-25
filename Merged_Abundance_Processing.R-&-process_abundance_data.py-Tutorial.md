@@ -21,7 +21,7 @@ The function is then directly applicable to the merged abundance file, and will 
 
 
 
-## For use in Python
+## For use in Python with process_abundance_data.py
 
 `python process_abundance_data.py /path/to/your/merged_abundance_table_example.txt /path/to/output_directory`
 
