@@ -1,6 +1,8 @@
 **Merged_Abundance_Processing.R Tutorial**
 
-This RScript is designed for use downstream of [MetaPhlAn4](https://github.com/biobakery/MetaPhlAn) analysis.
+This R function is designed for use downstream of [MetaPhlAn4](https://github.com/biobakery/MetaPhlAn) analysis. 
+
+This function generates both read count tables and relative abundance tables for all taxonomic levels (Kingdom, Phylum, Class, Order, Family, Genus, Species, and Strain)  and saves the output to a specified directory and to the global environment. 
 
 Example output file: [merged_abundance_table_example.txt](https://github.com/user-attachments/files/15971583/merged_abundance_table_example.txt)
 
