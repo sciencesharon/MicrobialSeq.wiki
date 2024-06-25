@@ -2,7 +2,7 @@
 
 These functions are designed for use downstream of [MetaPhlAn4](https://github.com/biobakery/MetaPhlAn) analysis. 
 
-They generates both read count tables and relative abundance tables for all taxonomic levels (Kingdom, Phylum, Class, Order, Family, Genus, Species, and Strain)  and saves the output to a specified directory, and in R also saves to the global environment. 
+They generate both read count tables and relative abundance tables for all taxonomic levels (Kingdom, Phylum, Class, Order, Family, Genus, Species, and Strain)  and save the output to a specified directory, and in R also saves to the global environment. 
 
 ## Input File Example
 
