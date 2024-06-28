@@ -31,23 +31,23 @@ If you are subsetting the beta diversity matrix, don't forget to subset your met
 
 ### Run the function
 
-**file_paths**: this is the list of file paths to your beta diversity files
+* **file_paths**: this is the list of file paths to your beta diversity files
 
-**subset_names**: this is the list of column & row names by which to subset the beta diversity matrices
+* **subset_names**: this is the list of column & row names by which to subset the beta diversity matrices
 
-**output_dir**: this is the directory to save the output files
+* **output_dir**: this is the directory to save the output files
 
-**prefix**: this is the prefix to be added to each output file
+* **prefix**: this is the prefix to be added to each output file
 
-**colour** & **fill**: these are your grouping variable found in the metadata (must be one of the metadata column names) -  I typically set these as the same variable.
+* **colour** & **fill**: these are your grouping variable found in the metadata (must be one of the metadata column names) -  I typically set these as the same variable.
 
-**title**: optionally adds a title to the PCoA plot
+* **title**: optionally adds a title to the PCoA plot
 
-**fill_palette**:optionally changes the colors of the ellipses for the grouping variables
+* **fill_palette**:optionally changes the colors of the ellipses for the grouping variables
 
-**plot_height** and **plot_width** optionally changes the dimensions of the output .pdf files
+* **plot_height** and **plot_width** optionally changes the dimensions of the output .pdf files
 
-**plot**: by default is TRUE, if FALSE does not output PCoA plots for the beta diversity matrices and instead only outputs the matrices to the global environment and as .csv files
+* **plot**: by default is TRUE, if FALSE does not output PCoA plots for the beta diversity matrices and instead only outputs the matrices to the global environment and as .csv files
 
 `pcoa <- process_tsv_files(file_paths = files,
                                subset_names = subset.group,
