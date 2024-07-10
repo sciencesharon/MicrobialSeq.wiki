@@ -6,7 +6,7 @@ Ever wanted to make a really nice demographic summary table for publication?
 
 One that perhaps looks like this:
 
-![image](https://imgur.com/JF8uqpa)
+<img src="https://github.com/sciencesharon/ShotgunSequencing/assets/67753816/dfae776c-5ebd-4433-ac24-dd167bc98d6e" width="400">
 
 This is the script for you! 
 
