@@ -6,7 +6,7 @@ Ever wanted to make a really nice demographic summary table for publication?
 
 One that perhaps looks like this:
 
-![](https://imgur.com/a/8WiCbC9)
+![image](https://imgur.com/JF8uqpa)
 
 This is the script for you! 
 
