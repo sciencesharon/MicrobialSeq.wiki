@@ -1,1 +1,1 @@
-Welcome to the ShotgunSequencing wiki!
+Welcome to the wiki!
