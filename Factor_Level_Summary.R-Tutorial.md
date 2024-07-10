@@ -8,6 +8,7 @@ One that perhaps looks like this:
 
 <img src="https://github.com/sciencesharon/ShotgunSequencing/assets/67753816/dfae776c-5ebd-4433-ac24-dd167bc98d6e" width="400">
 
+
 This is the script for you! 
 
 * It takes the input of metadata with samples in rows and character data with factor levels in columns.
