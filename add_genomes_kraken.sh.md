@@ -137,7 +137,7 @@ To build custom kraken database only:
 --kraken-path /programs/kraken2.1.3 
 
 
-To build both custom kraken2db and bracken
+To build both custom kraken2db and bracken:
 
 ./add_genomes_kraken.sh \
 --builddb \
