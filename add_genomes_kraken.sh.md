@@ -1,4 +1,4 @@
-# How to use my add_genomes_kraken.sh to create custom kraken2 bacterial databases
+# How to use add_genomes_kraken.sh to create custom kraken2 bacterial databases
 
 This script utilizes kraken2 and enables the automated addition of custom genomes (at the strain level only) to the kraken2db for bacteria. It takes the input of .fna genome files and automatically formats and updates the appropriate files within the kraken2db with your genomes. 
 
